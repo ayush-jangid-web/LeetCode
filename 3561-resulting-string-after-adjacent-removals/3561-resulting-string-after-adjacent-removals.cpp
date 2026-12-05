@@ -20,8 +20,7 @@ public:
         int n = s.length();
         string ans = "";
         stack<char>st;
-        st.push(s[0]);
-        for (int i = 1; i < n; i++) {
+        for (int i = 0; i < n; i++) {
             char ch = s[i];
             if(st.empty()){
                 st.push(ch);
