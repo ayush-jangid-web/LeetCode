@@ -1,9 +1,7 @@
 class Solution {
     bool checkElementTogether(char a, char b) {
         // for all
-        int first = a - 0;
-        int second = b - 0;
-        if ((first + 1 == second) || first - 1 == second) {
+        if (abs(a-b) == 1) {
             return true;
         }
 
