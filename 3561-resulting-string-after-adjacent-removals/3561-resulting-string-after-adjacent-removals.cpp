@@ -33,8 +33,7 @@ public:
             }
         }
 
-        int m = st.size();
-        if (m == 0) {
+        if(st.size() == 0){
             return "";
         }
 
